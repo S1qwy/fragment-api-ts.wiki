@@ -1,5 +1,3 @@
-# Exceptions and Limits
-
 **3.0.0 / Reliability**
 
 ## Failure is not uncertainty

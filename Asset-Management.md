@@ -1,5 +1,3 @@
-# Asset Management
-
 **3.0.0 / User-owned operations**
 
 Private account methods require your own full cookie session.

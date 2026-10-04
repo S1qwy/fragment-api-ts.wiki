@@ -1,5 +1,3 @@
-# Marketplace and Search
-
 **3.0.0 / Discovery**
 
 ## Recipient lookup

@@ -1,5 +1,3 @@
-# Data Models
-
 **3.0.0 / TypeScript contracts**
 
 Public interfaces are exported from fragment-api-ts.

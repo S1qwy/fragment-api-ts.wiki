@@ -1,5 +1,3 @@
-# Examples
-
 **3.0.0 / Executable workflows**
 
 Examples live in the repository's examples directory.

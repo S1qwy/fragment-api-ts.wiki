@@ -1,5 +1,3 @@
-# Client and Authentication
-
 **3.0.0 / Integration**
 
 ## Constructor

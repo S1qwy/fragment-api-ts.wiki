@@ -1,5 +1,3 @@
-# Purchases and Giveaways
-
 **3.0.0 / Payments**
 
 ## Methods
